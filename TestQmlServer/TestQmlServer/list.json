@@ -1,0 +1,42 @@
+[
+  {
+    "time": "00:02:16",
+    "title": "01 The Bad Guys预告 MP4格式",
+    "url": "http://vfx.mtime.cn/Video/2021/07/09/mp4/210709172715355157.mp4"
+  },
+  {
+    "time": "00:00:30",
+    "title": "02 Window通用安装教程 本地MP4",
+    "url": "file:///E:/Project/CxxProject/EdoyunPlayer/Win通用安装教程.mp4"
+  },
+  {
+    "time": "00:01:40",
+    "title": "03 同步信号 m3u8格式",
+    "url": "http://playertest.longtailvideo.com/adaptive/bipbop/gear4/prog_index.m3u8"
+  },
+  {
+    "time": "00:00:05",
+    "title": "04 big buck bunny flv格式",
+    "url": "https://sample-videos.com/video123/flv/720/big_buck_bunny_720p_1mb.flv"
+  },
+  {
+    "time": "00:30:01",
+    "title": "05 同步信号 m3u8格式",
+    "url": "http://devimages.apple.com/iphone/samples/bipbop/bipbopall.m3u8"
+  },
+  {
+    "time": "01:38:20",
+    "title": "06 电影INBRED m3u8格式",
+    "url": "https://qq.sd-play.com/20220310/jMEPNAwK/index.m3u8"
+  },
+  {
+    "time": "00:03:25",
+    "title": "07 将进酒（自定义服务器测试） m3u8格式",
+    "url": "http://127.0.0.1:8080/jjj.m3u8"
+  },
+  {
+    "time": "00:19:54",
+    "title": "lsx_test",
+    "url": "file:///D:/gpu.mp4"
+  }
+]

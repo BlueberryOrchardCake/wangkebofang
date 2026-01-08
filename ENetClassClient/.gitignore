@@ -1,0 +1,27 @@
+# Build outputs
+/build/
+/cmake-build-*/
+/build-*/
+
+# Qt Creator user files
+*.user
+*.user.*
+.qtcreator/
+
+# IDE
+.vs/
+.idea/
+
+# Compiled outputs
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.exe
+*.pdb
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+# Visual Studio / MSBuild
+.vs/
+*.suo
+*.user
+*.user.*
+*.VC.db
+*.VC.VC.opendb
+ipch/
+x64/
+x86/
+Debug/
+Release/
+*.ilk
+*.pdb
+*.idb
+*.obj
+*.tlog
+*.log
+
+# Qt / CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.pro.user*
+*.qmlc
+*.jsc
+
+# OS
+Thumbs.db
+.DS_Store
